@@ -32,8 +32,8 @@ You'll need the controller's USB product name, because that is how the app recog
 
 Needs Android 8.0 or later.
 
-1. Sign in to GitHub, open the [Actions tab](../../actions), choose the latest successful build and download the `apk` file at the bottom.
-2. Unzip it and install the APK. If you already have X5 Launcher from another build, uninstall it first.
+1. Download `X5-Launcher.apk` from the [latest release](../../releases/latest).
+2. Install it. If you have a test build from the Actions tab, uninstall that first.
 3. Open the app and choose your frontend.
 4. Plug in the controller. If Android asks which app to use, choose X5 Launcher and tick the box to always use it.
 

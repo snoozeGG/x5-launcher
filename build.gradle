@@ -1,4 +1,8 @@
 plugins { id "com.android.application" version "8.7.3" }
+
+// GitHub Actions writes this file from the KEYSTORE_BASE64 secret. Never commit it.
+def releaseKey = file("release.jks")
+
 android {
     namespace "io.github.x5launcher"
     compileSdk 35
@@ -8,5 +12,21 @@ android {
         targetSdk 35
         versionCode 2
         versionName "2.0"
+    }
+    signingConfigs {
+        if (releaseKey.exists()) {
+            permanent {
+                storeFile releaseKey
+                storePassword "android"
+                keyAlias "a"
+                keyPassword "android"
+            }
+        }
+    }
+    buildTypes {
+        release {
+            // Forks without the key still get an installable APK.
+            signingConfig releaseKey.exists() ? signingConfigs.permanent : signingConfigs.debug
+        }
     }
 }
