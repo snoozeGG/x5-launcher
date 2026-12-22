@@ -48,3 +48,7 @@ gradle assembleDebug
 The APK is saved in `build/outputs/apk/debug`.
 
 This is an unofficial app and isn't made by GameSir.
+
+## License
+
+[MIT](LICENSE)
