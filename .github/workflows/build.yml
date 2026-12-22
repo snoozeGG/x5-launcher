@@ -27,9 +27,8 @@ jobs:
           path: X5-Launcher.apk
       # Pushing a tag such as v2.0 publishes a release, but only with the permanent key.
       - name: Publish release
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: startsWith(github.ref, 'refs/tags/v') && env.KEYSTORE_BASE64 != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          test -f release.jks || { echo "KEYSTORE_BASE64 secret is missing"; exit 1; }
           gh release create "$GITHUB_REF_NAME" X5-Launcher.apk --title "X5 Launcher ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md
