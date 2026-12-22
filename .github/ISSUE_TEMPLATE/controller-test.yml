@@ -1,0 +1,35 @@
+name: Controller test request
+description: Offer to test a controller that isn't supported yet
+title: "Controller: "
+body:
+  - type: input
+    id: controller
+    attributes:
+      label: Controller
+      placeholder: Brand and model
+    validations:
+      required: true
+  - type: input
+    id: usb-name
+    attributes:
+      label: USB product name
+      description: Exactly as a USB device info app shows it, including spaces and hyphens.
+      placeholder: GameSir-X5 Lite
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+    validations:
+      required: true
+  - type: checkboxes
+    id: testing
+    attributes:
+      label: Testing
+      options:
+        - label: I can install a test build and report back
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
