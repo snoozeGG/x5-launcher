@@ -1,0 +1,44 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingHorizontal="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingVertical="12dp">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/icon_button" android:src="@drawable/ic_back" android:contentDescription="@string/back" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:text="@string/settings" android:textColor="@color/text" android:textSize="22sp" android:fontFamily="sans-serif-medium" android:accessibilityHeading="true" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="20dp">
+            <TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8dp" android:paddingTop="12dp" android:paddingBottom="8dp" android:text="@string/launching" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/group">
+                <LinearLayout android:id="@+id/auto_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72dp" android:background="@drawable/row" android:gravity="center_vertical" android:paddingHorizontal="20dp" android:paddingVertical="14dp" android:clickable="true" android:focusable="true">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/auto_launch" />
+                    <TextView android:text="@string/auto_on" style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <Switch android:id="@+id/auto_switch" style="@style/Toggle" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/frontend_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72dp" android:background="@drawable/row" android:gravity="center_vertical" android:paddingHorizontal="20dp" android:paddingVertical="14dp" android:clickable="true" android:focusable="true">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/preferred_frontend" />
+                    <TextView android:id="@+id/frontend_value" style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_next" android:importantForAccessibility="no" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8dp" android:paddingTop="24dp" android:paddingBottom="8dp" android:text="@string/app_section" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/group">
+                <LinearLayout android:id="@+id/reset_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72dp" android:background="@drawable/row" android:gravity="center_vertical" android:paddingHorizontal="20dp" android:paddingVertical="14dp" android:clickable="true" android:focusable="true">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/reset_preferences" />
+                    <TextView android:text="@string/reset_detail" style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/version_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72dp" android:background="@drawable/row" android:gravity="center_vertical" android:paddingHorizontal="20dp" android:paddingVertical="14dp" >
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/version" />
+                    <TextView android:id="@+id/version" style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8dp" android:paddingTop="24dp" android:paddingBottom="8dp" android:text="@string/about" />
+            <TextView style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/group" android:padding="20dp" android:text="@string/about_text" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

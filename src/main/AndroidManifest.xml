@@ -6,19 +6,30 @@
             <category android:name="android.intent.category.LAUNCHER" />
         </intent>
     </queries>
-    <application android:label="X5 Launcher" android:allowBackup="false">
+    <application android:label="@string/app_name" android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher" android:theme="@style/AppTheme">
+
+        <!-- Started by Android when the controller is plugged in. Never shows anything itself. -->
         <activity android:name=".MainActivity" android:exported="true"
             android:theme="@android:style/Theme.NoDisplay"
             android:excludeFromRecents="true" android:taskAffinity="">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
             <intent-filter>
                 <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
             </intent-filter>
             <meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
                 android:resource="@xml/device_filter" />
         </activity>
+
+        <activity android:name=".DashboardActivity" android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".FrontendPickerActivity" android:exported="false"
+            android:label="@string/choose_frontend" />
+        <activity android:name=".SettingsActivity" android:exported="false"
+            android:label="@string/settings" />
     </application>
 </manifest>

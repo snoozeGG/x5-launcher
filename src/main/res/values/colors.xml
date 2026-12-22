@@ -1,0 +1,12 @@
+<resources>
+    <color name="background">#12151C</color>
+    <color name="surface">#1C212B</color>
+    <color name="raised">#2A313E</color>
+    <color name="outline">#465063</color>
+    <color name="text">#EFF2F7</color>
+    <color name="text_muted">#A3ADBD</color>
+    <color name="accent">#FFB938</color>
+    <color name="on_accent">#231700</color>
+    <color name="good">#62D8A4</color>
+    <color name="bad">#FF8A7A</color>
+</resources>
